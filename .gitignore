@@ -1,0 +1,34 @@
+# Telegram session files (contain credentials)
+*.session
+
+# Scraped data
+*.csv
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Compiled executables
+*.exe
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
